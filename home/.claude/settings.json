@@ -14,7 +14,8 @@
       "Bash(git worktree prune *)",
       "Bash(git branch -d *)",
       "Bash(git branch -D *)",
-      "Bash(git branch --delete *)"
+      "Bash(git branch --delete *)",
+      "mcp__claude-artifacts"
     ],
     "ask": [
       "Bash(git worktree remove -f *)",
