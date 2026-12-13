@@ -281,13 +281,43 @@
   "feedbackDrafts": "off",
   "modelSettings": {
     "claude-opus-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 800000
     },
     "claude-opus-5-5": {
-      "effortLevel": "high"
+      "effortLevel": "high",
+      "autoCompactWindow": 800000
     },
     "claude-fable-5-2": {
-      "effortLevel": "high"
+      "effortLevel": "high",
+      "autoCompactWindow": 800000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 800000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 800000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 800000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 800000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 800000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 800000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 800000
+    },
+    "claude-mythos-5-2": {
+      "autoCompactWindow": 800000
+    },
+    "claude-mythos-5-1": {
+      "autoCompactWindow": 800000
     }
   },
   "skipWorkflowUsageWarning": true,
