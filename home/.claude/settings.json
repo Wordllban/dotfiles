@@ -52,6 +52,7 @@
     ]
   },
   "model": "opus",
+  "autoCompactWindow": 600000,
   "skillOverrides": {
     "grilling": "user-invocable-only",
     "codebase-design": "user-invocable-only",
@@ -282,42 +283,42 @@
   "modelSettings": {
     "claude-opus-5": {
       "effortLevel": "xhigh",
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-opus-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-fable-5-2": {
       "effortLevel": "high",
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-sonnet-5-5": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-haiku-5-5": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-fable-5-1": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-sonnet-5": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-fable-5": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-opus-4-8": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-opus-4-7": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-mythos-5-2": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     },
     "claude-mythos-5-1": {
-      "autoCompactWindow": 800000
+      "autoCompactWindow": 600000
     }
   },
   "skipWorkflowUsageWarning": true,
